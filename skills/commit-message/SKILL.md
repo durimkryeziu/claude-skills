@@ -1,3 +1,8 @@
+---
+name: commit-message
+description: Craft Git commit messages following Chris Beams' seven rules — imperative subject, 50-char limit, body explains why not how. Includes JIRA ID detection from branch names.
+---
+
 # Claude Code Skill: Craft Git Commit Messages (Chris Beams style)
 
 Source: *How to Write a Git Commit Message* by Chris Beams (`https://cbea.ms/git-commit/`).  
