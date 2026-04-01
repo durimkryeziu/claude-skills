@@ -6,7 +6,7 @@ A curated collection of Claude Code skills for use with the `/skill-name` comman
 
 ### commit-message
 
-Craft Git commit messages following Chris Beams' seven rules — imperative subject, 50-char limit, body explains why not how. Includes JIRA ID detection from branch names.
+Craft Git commit messages following [Chris Beams](https://chris.beams.io/git-commit)' seven rules — imperative subject, 50-char limit, body explains why not how. Includes JIRA ID detection from branch names.
 
 **Install:**
 
